@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "outFile": "./dist/main.js",
+    "sourceMap": true,
+    "noImplicitAny": true,
+    "module": "none",
+    "target": "es5",
+    "allowJs": true,
+    "moduleResolution": "node",
+    "types": []
+  },
+  "files": ["js/main.ts"]
+}
